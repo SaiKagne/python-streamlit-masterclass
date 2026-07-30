@@ -78,9 +78,9 @@ st.markdown("""
 
 
 # Define the pages using the modern Streamlit API
-overview = st.Page("pages/overview.py", title="Overview", icon="🏆")
-match_report = st.Page("pages/match_report.py", title="Match Report", icon="📋")
-physical_perf = st.Page("pages/physical_performance.py", title="Physical Performance", icon="⚡")
+overview = st.Page("pages/Overview.py", title="Overview", icon="🏆")
+match_report = st.Page("pages/Match_Report.py", title="Match Report", icon="📋")
+physical_perf = st.Page("pages/Physical_Performance.py", title="Physical Performance", icon="⚡")
 
 # Initialize the router
 pg = st.navigation([overview, match_report, physical_perf])
